@@ -35,6 +35,6 @@ Yes! There is a simple user guide, and ways to install!
 
 #Questions/Issues?
 
-Just use the issues here 
+Just use the issues <a href="https://github.com/jdc20181/BeffsEasyNotes/issues">here </a>
 
 (c) 2016 BeffsEasyNotes 
